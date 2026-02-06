@@ -16,13 +16,13 @@ Tecnologias utilizadas
 * **Maven 3.8+**
 * **Postman or Insomnia (for querys)**
 
-# DB acess
+# DB access
 * Console do H2:
 http://localhost:8080/h2-console
 
-JDBC URL: jdbc:h2:mem:studentdb
-Username: sa
-password: 
+*JDBC URL: jdbc:h2:mem:studentdb
+*Username: sa
+*Password: 
 
 # Postman querys
 GET: localhost:8080/dashboard ou localhost:8080/dashboard/students
